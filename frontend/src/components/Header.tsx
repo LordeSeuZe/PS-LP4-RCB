@@ -1,8 +1,9 @@
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { clearAuth, getStoredUser } from "../services/api";
 
 export function Header() {
   const navigate = useNavigate();
+  useLocation(); // força atualização do Header ao trocar de rota (login/logout)
   const user = getStoredUser();
 
   function handleLogout() {

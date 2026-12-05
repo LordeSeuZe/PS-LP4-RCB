@@ -1,4 +1,4 @@
-import { Game } from "../types";
+import type { Game } from "../types";
 
 interface GameCardProps {
   game: Game;

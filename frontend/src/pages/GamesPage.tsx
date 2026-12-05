@@ -1,7 +1,7 @@
-import { FormEvent, useEffect, useState } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { GameCard } from "../components/GameCard";
 import { apiRequest } from "../services/api";
-import { Game, GameStatus } from "../types";
+import type { Game, GameStatus } from "../types";
 
 export function GamesPage() {
   const [games, setGames] = useState<Game[]>([]);

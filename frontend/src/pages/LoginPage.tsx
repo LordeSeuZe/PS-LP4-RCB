@@ -1,7 +1,7 @@
-import { FormEvent, useState } from "react";
+import { useState, type FormEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { apiRequest, saveAuth } from "../services/api";
-import { AuthResponse } from "../types";
+import type { AuthResponse } from "../types";
 
 export function LoginPage() {
   const navigate = useNavigate();
