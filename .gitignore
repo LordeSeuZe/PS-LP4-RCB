@@ -1,0 +1,18 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env
+
+# Banco de dados SQLite
+*.db
+*.db-journal
+
+# Prisma generated e builds
+generated/
+dist/
+build/
+
+# Logs e sistema
+*.log
+.DS_Store
